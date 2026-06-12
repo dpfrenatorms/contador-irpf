@@ -1,0 +1,18 @@
+{
+  "name": "contador-irpf-2026-marketplace",
+  "owner": {
+    "name": "Renato"
+  },
+  "metadata": {
+    "description": "Marketplace pessoal do plugin Contador IRPF 2026 (IRPF + criptoativos/DeCripto).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "contador-irpf-2026",
+      "source": "./contador-irpf-2026",
+      "version": "0.3.0",
+      "description": "Agente contador especialista em IRPF 2026 (ano-calendario 2025): triagem fiscal, coleta documental, planilhamento, calculo tributario e mapeamento de fichas, com suporte a DeCripto (IN RFB 2.291/2025), isencao mensal de R$ 35k mantida, regime nacional x exterior (Lei 14.754/2023) e componentes mensal/anual da DeCripto."
+    }
+  ]
+}

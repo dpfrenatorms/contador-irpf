@@ -1,0 +1,17 @@
+{
+  "name": "contador-irpf-2026",
+  "version": "0.3.0",
+  "description": "Agente contador especialista em Declaração de IRPF 2026 (ano-calendário 2025). Inclui skills para triagem fiscal, coleta documental, planilhamento automatizado, cálculo tributário e mapeamento para fichas do PGD/MIR, com scripts auxiliares de validação de CPF/CNPJ e cálculo de imposto. Atualizado com suporte à DeCripto (IN RFB nº 2.291/2025), isenção mensal de R$ 35k mantida (MP 1.303/2025 caducada), distinção de regime nacional × exterior (Lei 14.754/2023) e componentes mensal/anual da DeCripto.",
+  "author": {
+    "name": "Renato"
+  },
+  "keywords": [
+    "irpf",
+    "imposto-de-renda",
+    "receita-federal",
+    "contador",
+    "tributario",
+    "declaracao",
+    "brasil"
+  ]
+}
